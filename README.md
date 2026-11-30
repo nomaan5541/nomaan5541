@@ -35,3 +35,9 @@
 
 #### 🛠️ Core Tech Stack & Tools
 `React` · `Next.js` · `TypeScript` · `Node.js` · `TailwindCSS` · `Python` · `Docker` · `PostgreSQL` · `AWS` · `Git` · `Figma` · `GraphQL`
+
+---
+
+#### 📌 Activity & Hackathon Note
+- **Consistent Daily Engineering:** 220+ active days over the past year across full-stack web, Android, and AI projects.
+- **March 8–9, 2026 Spike (SheBuild / Lovable 1-Day Event):** The high commit count on those two days comes from participating in the **SheBuild / Lovable** 1-day free sprint, where Lovable auto-committed every iteration directly to [`complete-blueprint-kit`](https://github.com/nomaan5541/complete-blueprint-kit) and [`eduprimex`](https://github.com/nomaan5541/eduprimex).
